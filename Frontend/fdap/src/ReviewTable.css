@@ -1,0 +1,48 @@
+.review-table {
+  margin: 20px;
+  background-color: #fff;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.review-table h2 {
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 16px;
+}
+
+.review-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.review-table th,
+.review-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eaeaea;
+  text-align: left;
+}
+
+.review-table th {
+  background-color: #f8f8f8;
+  color: #666;
+  font-weight: 600;
+}
+
+.review-table td button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.delete {
+  background-color: #e53935;
+  color: white;
+}
+
+.warn {
+  background-color: #ffa000;
+  color: white;
+}

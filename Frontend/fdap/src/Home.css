@@ -1,0 +1,239 @@
+/* General Reset */
+body {
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Homepage Styling */
+.homepage {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fff;
+  color: #333;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1c1c1c;
+  padding: 1rem 2rem;
+  flex-wrap: wrap;
+}
+
+/* Logo */
+.logo {
+  color: rgb(0, 255, 34);
+  font-size: 2.8rem;
+  font-family: system-ui, sans-serif;
+  font-weight: bold;
+}
+
+/* Logo Hover Effect */
+.logo:hover {
+  color: #ffffff;
+  font-size: 4.8rem;
+  transition: color 0.3s ease, font-size 0.3s ease;
+}
+
+/* Navbar Links Container */
+.navbar nav {
+  display: flex;
+  gap: 1.5rem;
+}
+
+/* Navbar Links */
+.navbar nav a {
+  color: greenyellow;
+  text-decoration: none;
+  font-size: 1.8rem;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  transition: color 0.3s ease, font-size 0.3s ease;
+}
+
+.navbar nav a:hover,
+.dropbtn:hover {
+  color: #f44336;
+  font-size: 1.4rem;
+}
+
+/* Dropdown Button */
+.dropbtn {
+  color: greenyellow;
+  text-decoration: none;
+  background: none;
+  border-radius: 10px;
+  border: none;
+  font-size: 1.8rem;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  cursor: pointer;
+}
+
+/* Dropdown Container */
+.dropdown {
+  position: relative;
+}
+
+/* Dropdown Menu */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #222; /* changed */
+  color: white;
+  min-width: 160px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  z-index: 2;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* Dropdown Links */
+.dropdown-content a {
+  padding: 10px 16px;
+  display: block;
+  text-decoration: none;
+  color: white; /* changed */
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.dropdown-content a:hover {
+  background-color: #444;
+  color: #ff4c4c;
+  font-size: 1.1rem;
+}
+
+/* Show dropdown on hover */
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* HERO SECTION */
+.hero {
+  position: relative;
+  height: 70vh; /* reduced */
+  width: 100%;
+  background-image: url('../assets/your-image.jpg'); /* replace with actual path */
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: rgba(0, 0, 0, 0.4); /* dark overlay */
+  z-index: 1;
+}
+
+.hero-text {
+  position: relative;
+  z-index: 2;
+  padding: 20px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  color: #ff4c4c;
+}
+
+.hero-text p {
+  font-size: 1.2rem;
+  color: #f0f0f0;
+  margin-top: 0.5rem;
+}
+
+/* INFO SECTION */
+.info {
+  background: #f9f9f9;
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.info h2 {
+  color: #222;
+  margin-bottom: 1rem;
+}
+
+.features {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.feature-card {
+  background: white;
+  width: 250px;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.feature-card h3 {
+  color: #e53935;
+  margin-bottom: 0.5rem;
+}
+
+/* FOOTER */
+.footer {
+  background-color: #e53935;
+  color: white;
+  text-align: center;
+  padding: 2rem;
+}
+
+.footer h3 {
+  margin-bottom: 1rem;
+}
+
+.branches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+}
+
+.branch {
+  width: 180px;
+}
+
+/* RESPONSIVENESS */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .features,
+  .branches {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-text h1 {
+    font-size: 2rem;
+  }
+
+  .hero-text p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-text h1 {
+    font-size: 1.6rem;
+  }
+
+  .hero-text p {
+    font-size: 0.9rem;
+  }
+}

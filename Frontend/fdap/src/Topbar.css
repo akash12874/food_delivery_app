@@ -1,0 +1,20 @@
+.topbar {
+  background-color: #fff;
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e2e2e2;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.topbar h1 {
+  font-size: 22px;
+  color: #333;
+  font-weight: bold;
+}
+
+.topbar .admin-info {
+  font-size: 16px;
+  color: #888;
+}
